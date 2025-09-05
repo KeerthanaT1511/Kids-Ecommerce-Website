@@ -1,0 +1,295 @@
+* {
+  margin: 0;
+  padding: 0;
+  
+}
+body{
+  background: #f8f9fa;
+}
+nav {
+  height: 70px;
+}
+.navbar.sticky-top { 
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06); 
+}
+
+.navbar-search {
+  width: 480px;
+  max-width: 60vw;
+}
+
+.search-input {
+  padding-left: 2.25rem;
+}
+
+/* leave space for icon */
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6c757d;
+}
+.search-input:not(:placeholder-shown) ~ .search-icon {
+  display: none;
+}
+
+.product-card {
+  transition: transform .15s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.wishlist-btn.active {
+  color: #e11d48;
+}
+
+.badge-pos {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(-40%, -60%);
+}
+.badge-pos1 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(70%, -70%);
+}
+#categorybar {
+  background-color: #ffd91c;
+  max-width: 100% !important;
+  padding-left: 20px;
+  padding-right: 20px;
+  display:flex;
+  justify-content: space-around;
+  height: 70px;
+}
+.flex-wrap a{
+  appearance: none;       /* remove default arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  text-align: center;
+  background: transparent;  /* blend with yellow */
+  border: none;
+  box-shadow: none;
+  outline: none;
+  text-decoration:none;
+  color: #333;             /* text color */
+  font-size: 25px;
+  font-weight: 500;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  display:flex;
+  justify-content: center;
+}
+.flex-wrap a:hover,
+.flex-wrap a:focus {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+/* Sidebar filter layout */
+.col-md-3.p-3.border-end {
+  padding: 1.25rem;
+  min-height: 70vh;               /* keeps sidebar tall for nicer look */
+}
+
+/* Filter header and clear button aligned */
+.col-md-3 .filters-header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:.5rem;
+  margin-bottom: .75rem;
+}
+.col-md-3 .filters-header h5 { margin:0; font-size:1.05rem; }
+
+/* Individual filter group spacing */
+.filter-group {
+  margin-bottom: 1.1rem;
+}
+.filter-group label {
+  display:block;
+  font-weight:600;
+  margin-bottom:.35rem;
+  color:#333;
+}
+
+/* make form controls full-width and consistent height */
+.col-md-3 .form-control,
+.col-md-3 .form-select {
+  height: 42px;
+  border-radius:6px;
+  box-shadow:none;
+  font-size: .95rem;
+}
+
+/* small Clear button appearance */
+.col-md-3 .btn-clear {
+  padding:.35rem .6rem;
+  font-size:.9rem;
+  height:38px;
+}
+
+/* tighten up the price inputs */
+.col-md-3 input[type="number"] {
+  height:40px;
+}
+.filter-group {
+  margin-bottom: 1.2rem;
+  justify-content: flex-end;
+}
+.filter-group label {
+  font-weight: 600;
+  margin-bottom: .35rem;
+  display: block;
+}
+
+/* visually separate the sidebar on wide screens */
+@media (min-width: 992px) {
+  .col-md-3.border-end { border-right: 1px solid #eee; }
+}
+
+/* small screens: compress spacing */
+@media (max-width: 767px) {
+  .col-md-3 { padding: .75rem; min-height: auto; }
+  .col-md-3 .form-control, .col-md-3 .form-select { height:38px; }
+}
+
+.carousel-item {
+  background: #f8f9fa;   /* light gray (use #fff if you want white) */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;     /* keeps height stable even if image is smaller */
+}
+.carousel-item img {
+  display: block;
+  margin: 0 auto;
+  width: 70%;            
+  object-fit: contain;
+}
+.carousel-control-prev{
+  color:#ffd91c;
+  border: 1px solid;
+  border-radius: 50%;
+}
+#cardImage{
+  background: #f8f9fa;
+}
+.boutique{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* Footer styles */
+.site-footer {
+  background: #dff6f4; /* soft aqua */
+  color: #08323b;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  padding: 28px 0 14px;
+  border-top: 1px solid rgba(0,0,0,0.04);
+}
+
+.container { max-width:1200px; margin:0 auto; padding:0 16px; }
+
+/* top area: 4 columns on desktop, stacked on small screens */
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 8px 0 20px;
+}
+
+.footer-col h5 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0a3a3f;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-col ul li { margin: 6px 0; }
+.footer-col a {
+  color: #0a3a3f;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.footer-col a:hover { text-decoration: underline; }
+
+/* social & newsletter */
+.socials { display:flex; gap:8px; padding:0; margin:0 0 10px; }
+.socials li { list-style:none; }
+.socials a { font-weight:600; font-size:0.9rem; color:#0a3a3f; }
+
+.newsletter .small { display:block; margin-bottom:6px; color:#28585c; }
+
+.newsletter-row { display:flex; gap:8px; }
+.form-input {
+  padding:8px 10px;
+  border-radius:6px;
+  border:1px solid rgba(0,0,0,0.08);
+  outline:none;
+  flex:1;
+  background:#fff;
+  font-size:0.95rem;
+}
+.btn-cta {
+  background:#ff6b00;
+  color:white;
+  border:0;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:700;
+}
+
+/* footer bottom */
+.footer-bottom {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding-top:12px;
+  border-top:1px solid rgba(0,0,0,0.03);
+  margin-top:14px;
+}
+.footer-bottom small { color:#235151; font-size:0.9rem; }
+
+/* back-to-top button */
+#backToTop {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width:40px;
+  height:40px;
+  border-radius:8px;
+  border:0;
+  background: #ff6b00;
+  color:#fff;
+  display:none;
+  cursor:pointer;
+  box-shadow:0 6px 18px rgba(0,0,0,0.12);
+  font-weight:700;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .footer-top { grid-template-columns: repeat(2, 1fr); }
+  .newsletter-row { flex-direction: column; }
+  .footer-bottom { flex-direction: column; align-items:flex-start; gap:6px; }
+}
+@media (max-width: 480px) {
+  .footer-top { grid-template-columns: 1fr; }
+  .newsletter-row { gap:6px; }
+  .btn-cta { width:100%; }
+}
